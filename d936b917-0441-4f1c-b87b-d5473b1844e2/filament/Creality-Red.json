@@ -1,0 +1,69 @@
+{
+    "default_filament_colour": [
+        "#FF0000"
+    ],
+    "fan_cooling_layer_time": [
+        "30"
+    ],
+    "fan_min_speed": [
+        "70"
+    ],
+    "filament_density": [
+        "1.25"
+    ],
+    "filament_deretraction_speed": [
+        "15"
+    ],
+    "filament_end_gcode": [
+        "; filament end gcode"
+    ],
+    "filament_extruder_variant": [
+        "Direct Drive Standard"
+    ],
+    "filament_flow_ratio": [
+        "0.94"
+    ],
+    "filament_max_volumetric_speed": [
+        "21"
+    ],
+    "filament_retraction_length": [
+        "0.2"
+    ],
+    "filament_settings_id": [
+        "Creality-Red"
+    ],
+    "filament_start_gcode": [
+        "; filament start gcode\nSET_ACTIVE_SPOOL ID=15"
+    ],
+    "filament_vendor": [
+        "Creality"
+    ],
+    "from": "User",
+    "hot_plate_temp": [
+        "60"
+    ],
+    "hot_plate_temp_initial_layer": [
+        "60"
+    ],
+    "inherits": "Flashforge Generic PLA",
+    "name": "Creality-Red",
+    "nozzle_temperature": [
+        "210"
+    ],
+    "nozzle_temperature_initial_layer": [
+        "215"
+    ],
+    "overhang_fan_threshold": [
+        "25%"
+    ],
+    "pressure_advance": [
+        "0.06"
+    ],
+    "slow_down_layer_time": [
+        "5"
+    ],
+    "slow_down_min_speed": [
+        "10"
+    ],
+    "version": "2.3.1.10"
+}
