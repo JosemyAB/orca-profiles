@@ -1,0 +1,88 @@
+{
+	"accel_to_decel_enable": "1",
+	"bridge_speed": [
+		"35"
+	],
+	"default_acceleration": [
+		"12000"
+	],
+	"enable_arc_fitting": "disabled",
+	"enable_tower_interface_features": "1",
+	"exclude_object": "1",
+	"filename_format": "{first_object_name}_{filament_type[initial_tool]}_{print_time}.gcode",
+	"from": "Bundle",
+	"gap_infill_speed": [
+		"400"
+	],
+	"gcode_label_objects": "1",
+	"gyroid_optimized": "1",
+	"independent_support_layer_height": "0",
+	"inherits": "0.20mm Standard @FF C5",
+	"initial_layer_acceleration": [
+		"600"
+	],
+	"initial_layer_print_height": "0.24",
+	"inner_wall_speed": [
+		"450"
+	],
+	"internal_bridge_speed": [
+		"60"
+	],
+	"internal_solid_infill_acceleration": [
+		"25000"
+	],
+	"internal_solid_infill_speed": [
+		"400"
+	],
+	"name": "nice print @FF C5",
+	"outer_wall_acceleration": [
+		"8000"
+	],
+	"outer_wall_speed": [
+		"400"
+	],
+	"overhang_1_4_speed": [
+		"60"
+	],
+	"overhang_2_4_speed": [
+		"50"
+	],
+	"overhang_3_4_speed": [
+		"30"
+	],
+	"overhang_4_4_speed": [
+		"20"
+	],
+	"preheat_time": "18",
+	"prime_volume": "25",
+	"print_extruder_id": [
+		"1"
+	],
+	"print_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"print_settings_id": "nice print @FF C5",
+	"sparse_infill_pattern": "gyroid",
+	"sparse_infill_speed": [
+		"400"
+	],
+	"support_critical_regions_only": "1",
+	"top_surface_acceleration": [
+		"3000"
+	],
+	"top_surface_speed": [
+		"400"
+	],
+	"travel_acceleration": [
+		"30000"
+	],
+	"travel_speed": [
+		"600"
+	],
+	"version": "2.4.0.4",
+	"wall_generator": "arachne",
+	"wipe_tower_extra_rib_length": "5",
+	"wipe_tower_rib_width": "5",
+	"wipe_tower_sparse_layers_combination": "1",
+	"wipe_tower_wall_type": "rib"
+}

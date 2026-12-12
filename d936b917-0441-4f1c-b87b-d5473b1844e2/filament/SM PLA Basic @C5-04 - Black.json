@@ -1,0 +1,28 @@
+{
+	"compatible_printers": [],
+	"default_filament_colour": [
+		"#000000"
+	],
+	"filament_cost": [
+		"12"
+	],
+	"filament_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"filament_settings_id": [
+		"SM PLA Basic @C5-04 - Black"
+	],
+	"filament_start_gcode": [
+		"; filament start gcode\nSET_ACTIVE_SPOOL ID=34"
+	],
+	"from": "User",
+	"inherits": "Smart Materials PLA Basic @Flashforge Creator 5 0.4 nozzle - Josemy",
+	"name": "SM PLA Basic @C5-04 - Black",
+	"required_nozzle_HRC": [
+		"0"
+	],
+	"temperature_vitrification": [
+		"60"
+	],
+	"version": "2.4.0.3"
+}

@@ -1,0 +1,19 @@
+{
+	"compatible_printers": [],
+	"default_filament_colour": [
+		"#000000"
+	],
+	"filament_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"filament_settings_id": [
+		"ELEGOO PETG @C5-04 - Black"
+	],
+	"filament_start_gcode": [
+		"; filament start gcode\nSET_ACTIVE_SPOOL ID=36"
+	],
+	"from": "User",
+	"inherits": "ELEGOO PETG Rapid @Flashforge Creator 5 0.4 nozzle",
+	"name": "ELEGOO PETG @C5-04 - Black",
+	"version": "2.4.0.4"
+}
