@@ -35,6 +35,12 @@
 		"2",
 		"2"
 	],
+	"retract_restart_extra_toolchange": [
+		"0",
+		"0",
+		"0",
+		"0"
+	],
 	"retraction_length": [
 		"0.4",
 		"0.4",
@@ -43,11 +49,5 @@
 	],
 	"support_multi_bed_types": "0",
 	"time_cost": "0.12",
-	"version": "2.4.0.4",
-	"z_hop": [
-		"0.2",
-		"0.2",
-		"0.2",
-		"0.2"
-	]
+	"version": "2.4.0.4"
 }

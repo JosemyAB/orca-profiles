@@ -1,0 +1,24 @@
+{
+	"compatible_printers": [
+		"Flashforge Creator 5 - 0.6 - Josemy"
+	],
+	"default_filament_colour": [
+		"#000000"
+	],
+	"filament_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"filament_retraction_length": [
+		"1"
+	],
+	"filament_settings_id": [
+		"ELEGOO PETG @C5-06 - Black"
+	],
+	"filament_start_gcode": [
+		"; filament start gcode\nSET_ACTIVE_SPOOL ID=25"
+	],
+	"from": "User",
+	"inherits": "ELEGOO PETG Rapid @Flashforge Creator 5 0.4 nozzle",
+	"name": "ELEGOO PETG @C5-06 - Black",
+	"version": "2.4.0.4"
+}
