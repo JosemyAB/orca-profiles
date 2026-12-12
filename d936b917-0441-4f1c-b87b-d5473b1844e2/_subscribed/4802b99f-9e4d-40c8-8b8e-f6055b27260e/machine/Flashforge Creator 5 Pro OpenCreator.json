@@ -1,0 +1,54 @@
+{
+	"before_layer_change_gcode": ";BEFORE_LAYER_CHANGE\nSET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}\n;[layer_z]\n",
+	"deretraction_speed": [
+		"50",
+		"50",
+		"50",
+		"50"
+	],
+	"disable_m73": "0",
+	"file_start_gcode": "",
+	"from": "Bundle",
+	"host_type": "moonraker",
+	"inherits": "Flashforge Creator 5 Pro 0.4 nozzle",
+	"machine_end_gcode": ";end_gcode\n",
+	"machine_start_gcode": ";start_gcode\n\nSET_PRINT_STATS_INFO TOTAL_LAYER=[total_layer_count]\n\nM140 S[bed_temperature_initial_layer_single]\n\nM191 S[overall_chamber_temperature]\n\nM106 \n\nM106 P2 S0 ; Center_Fresh_Air_Input_Fan_for_PLA30%_(80_0-255)\n\nM106 S0 ; Model_Fan_(Heat_Break_Cooler_80-255)100%=255\n\nM106 P3 S0 ; Filter_Unit_Fan_0-255(ABS=255)\n\nG90\n\nM83\n\nSKEW_PROFILE LOAD=Califlower\n\n;start_gcode end",
+	"machine_tool_change_time": "5",
+	"name": "Flashforge Creator 5 Pro OpenCreator",
+	"nozzle_volume": [
+		"50",
+		"50",
+		"50",
+		"50"
+	],
+	"printable_area": [
+		"0x0",
+		"257x0",
+		"257x260",
+		"0x260"
+	],
+	"printable_height": "258",
+	"printer_agent": "moonraker",
+	"printer_extruder_id": [
+		"1",
+		"2",
+		"3",
+		"4"
+	],
+	"printer_extruder_variant": [
+		"Direct Drive Standard",
+		"Direct Drive Standard",
+		"Direct Drive Standard",
+		"Direct Drive Standard"
+	],
+	"printer_settings_id": "Flashforge Creator 5 Pro OpenCreator",
+	"retraction_speed": [
+		"50",
+		"50",
+		"50",
+		"50"
+	],
+	"time_lapse_gcode": "TIMELAPSE_TAKE_FRAME",
+	"tool_change_on_wipe_tower": "1",
+	"version": "2.3.2.60"
+}

@@ -1,0 +1,16 @@
+{
+    "author": "704a7c8f-1307-4724-bf33-d5b007a7b948",
+    "description": "# Offical OpenCreator Slicer Bundle\nThis comes with special configs that are used for OpenCreator. This may work with other Klipper mods for the Creator 5/5p.",
+    "filament_presets": [],
+    "id": "4802b99f-9e4d-40c8-8b8e-f6055b27260e",
+    "imported_time": 1795883509,
+    "name": "OpenCreator Offical Slicer Bundle",
+    "print_presets": [
+        "nice print @FF C5"
+    ],
+    "printer_presets": [
+        "Flashforge Creator 5 Pro OpenCreator"
+    ],
+    "updated_time": 0,
+    "version": "1.05"
+}
